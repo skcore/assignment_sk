@@ -1,0 +1,131 @@
+{
+	"info": {
+		"_postman_id": "b3ceb51e-7e01-4bcf-81fa-ea36091b9b01",
+		"name": "Demo",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "25423819"
+	},
+	"item": [
+		{
+			"name": "Users",
+			"item": [
+				{
+					"name": "GetUserById",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "GetAllUsers",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "CreateUser",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "10131013",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"userName\": \"santhoshkumar\",\r\n  \"password\": \"sksksk\",\r\n  \"email\": \"sk@gmail.com\",\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://localhost:7224/api/User/",
+							"protocol": "https",
+							"host": [
+								"localhost"
+							],
+							"port": "7224",
+							"path": [
+								"api",
+								"User",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "UpdateUser",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "10131013",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"id\":15,\r\n  \"userName\": \"bbbbbbb\",\r\n  \"password\": \"sksksk\",\r\n  \"email\": \"sk@gmail.com\",\r\n  \"createDateTime\": \"2025-11-15T17:04:49.807Z\",\r\n  \"createdBy\": 0,\r\n  \"updatedDateTime\": \"2025-11-15T17:04:49.807Z\",\r\n  \"updatedBy\": 0\r\n}"
+						},
+						"url": {
+							"raw": "https://localhost:7224/api/User/10",
+							"protocol": "https",
+							"host": [
+								"localhost"
+							],
+							"port": "7224",
+							"path": [
+								"api",
+								"User",
+								"10"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "DeleteUser",
+					"request": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "10131013",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://localhost:7224/api/User/?userId=15",
+							"protocol": "https",
+							"host": [
+								"localhost"
+							],
+							"port": "7224",
+							"path": [
+								"api",
+								"User",
+								""
+							],
+							"query": [
+								{
+									"key": "userId",
+									"value": "15"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}

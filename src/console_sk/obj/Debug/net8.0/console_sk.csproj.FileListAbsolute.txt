@@ -1,0 +1,14 @@
+F:\assignments\Solution1\console_sk\bin\Debug\net8.0\console_sk.exe
+F:\assignments\Solution1\console_sk\bin\Debug\net8.0\console_sk.deps.json
+F:\assignments\Solution1\console_sk\bin\Debug\net8.0\console_sk.runtimeconfig.json
+F:\assignments\Solution1\console_sk\bin\Debug\net8.0\console_sk.dll
+F:\assignments\Solution1\console_sk\bin\Debug\net8.0\console_sk.pdb
+F:\assignments\Solution1\console_sk\obj\Debug\net8.0\console_sk.GeneratedMSBuildEditorConfig.editorconfig
+F:\assignments\Solution1\console_sk\obj\Debug\net8.0\console_sk.AssemblyInfoInputs.cache
+F:\assignments\Solution1\console_sk\obj\Debug\net8.0\console_sk.AssemblyInfo.cs
+F:\assignments\Solution1\console_sk\obj\Debug\net8.0\console_sk.csproj.CoreCompileInputs.cache
+F:\assignments\Solution1\console_sk\obj\Debug\net8.0\console_sk.dll
+F:\assignments\Solution1\console_sk\obj\Debug\net8.0\refint\console_sk.dll
+F:\assignments\Solution1\console_sk\obj\Debug\net8.0\console_sk.pdb
+F:\assignments\Solution1\console_sk\obj\Debug\net8.0\console_sk.genruntimeconfig.cache
+F:\assignments\Solution1\console_sk\obj\Debug\net8.0\ref\console_sk.dll
