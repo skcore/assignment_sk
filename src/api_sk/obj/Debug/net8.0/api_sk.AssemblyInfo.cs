@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("api_sk")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4c52d7ef3f28fd9caf8552ef3b19b028fed90aac")]
 [assembly: System.Reflection.AssemblyProductAttribute("api_sk")]
 [assembly: System.Reflection.AssemblyTitleAttribute("api_sk")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
